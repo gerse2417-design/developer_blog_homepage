@@ -37,7 +37,7 @@ export async function signup(formData: FormData) {
     }
 
     revalidatePath('/', 'layout')
-    redirect('/login?mode=signup&message=' + encodeURIComponent('회원가입 확인 메일이 발송되었습니다.'))
+    redirect('/login?mode=signup&message=' + encodeURIComponent('회원가입이 완료되었습니다. 로그인해 주세요.'))
 }
 
 export async function logout() {
